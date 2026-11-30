@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-11-29T04:53:35.676Z",
-  "generatedAtET": "11/28/2026 11:53:35 PM ET",
+  "generatedAt": "2026-11-30T05:29:48.291Z",
+  "generatedAtET": "11/30/2026 12:29:48 AM ET",
   "pipeline": {
-    "jobsScanned": 712,
-    "eligible": 405,
-    "score7plus": 82,
+    "jobsScanned": 555,
+    "eligible": 198,
+    "score7plus": 85,
     "approved": 30,
-    "applications": 11,
-    "interviews": 2,
-    "rejections": 5,
+    "applications": 20,
+    "interviews": 1,
+    "rejections": 8,
     "recruiters": 0,
-    "crmTracked": 31
+    "crmTracked": 16
   },
   "lastRuns": {
-    "jobScan": "2026-11-28T23:53:35.676Z",
-    "news": "2026-11-28T19:53:35.676Z",
-    "gmailParsed": "2026-11-29T02:53:35.676Z",
-    "newsGenerated": "2026-11-28T19:53:35.676Z"
+    "jobScan": "2026-11-30T00:29:48.291Z",
+    "news": "2026-11-29T20:29:48.291Z",
+    "gmailParsed": "2026-11-30T03:29:48.291Z",
+    "newsGenerated": "2026-11-29T20:29:48.291Z"
   },
   "aiCosts": {
-    "totalSpent": 0.2295,
-    "totalCalls": 621,
-    "lastUpdated": "2026-11-29T03:53:35.676Z"
+    "totalSpent": 0.4826,
+    "totalCalls": 572,
+    "lastUpdated": "2026-11-30T04:29:48.291Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Technical Program Manager",
+      "title": "Product Operations Associate",
       "company": "Northwind Labs",
-      "location": "Remote (US)",
+      "location": "Chicago, IL",
       "score": 9,
       "url": "https://example.com/job/1002"
     },
     {
       "title": "Technical Program Manager",
-      "company": "Northwind Labs",
-      "location": "Chicago, IL",
-      "score": 8,
-      "url": "https://example.com/job/1000"
-    },
-    {
-      "title": "Technical Program Manager",
-      "company": "Umbrella Data",
-      "location": "Remote (US)",
-      "score": 8,
-      "url": "https://example.com/job/1001"
-    },
-    {
-      "title": "AI Product Manager",
-      "company": "Hooli Works",
+      "company": "Initech Cloud",
       "location": "Columbus, OH",
-      "score": 7,
+      "score": 9,
       "url": "https://example.com/job/1003"
     },
     {
-      "title": "Technical Program Manager",
-      "company": "Acme Analytics",
-      "location": "Columbus, OH",
-      "score": 7,
+      "title": "AI Product Manager",
+      "company": "Initech Cloud",
+      "location": "Austin, TX",
+      "score": 8,
       "url": "https://example.com/job/1004"
+    },
+    {
+      "title": "Technical Program Manager",
+      "company": "Northwind Labs",
+      "location": "Indianapolis, IN",
+      "score": 7,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Acme Analytics",
+      "location": "Chicago, IL",
+      "score": 7,
+      "url": "https://example.com/job/1001"
     }
   ]
 }
