@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-11-30T05:29:48.291Z",
-  "generatedAtET": "11/30/2026 12:29:48 AM ET",
+  "generatedAt": "2026-12-01T13:25:23.228Z",
+  "generatedAtET": "12/1/2026 8:25:23 AM ET",
   "pipeline": {
-    "jobsScanned": 555,
-    "eligible": 198,
-    "score7plus": 85,
-    "approved": 30,
-    "applications": 20,
-    "interviews": 1,
-    "rejections": 8,
-    "recruiters": 0,
-    "crmTracked": 16
+    "jobsScanned": 762,
+    "eligible": 392,
+    "score7plus": 95,
+    "approved": 10,
+    "applications": 55,
+    "interviews": 4,
+    "rejections": 14,
+    "recruiters": 2,
+    "crmTracked": 57
   },
   "lastRuns": {
-    "jobScan": "2026-11-30T00:29:48.291Z",
-    "news": "2026-11-29T20:29:48.291Z",
-    "gmailParsed": "2026-11-30T03:29:48.291Z",
-    "newsGenerated": "2026-11-29T20:29:48.291Z"
+    "jobScan": "2026-12-01T08:25:23.228Z",
+    "news": "2026-12-01T04:25:23.228Z",
+    "gmailParsed": "2026-12-01T11:25:23.228Z",
+    "newsGenerated": "2026-12-01T04:25:23.228Z"
   },
   "aiCosts": {
-    "totalSpent": 0.4826,
-    "totalCalls": 572,
-    "lastUpdated": "2026-11-30T04:29:48.291Z"
+    "totalSpent": 0.6201,
+    "totalCalls": 889,
+    "lastUpdated": "2026-12-01T12:25:23.228Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Product Operations Associate",
-      "company": "Northwind Labs",
-      "location": "Chicago, IL",
-      "score": 9,
-      "url": "https://example.com/job/1002"
-    },
-    {
-      "title": "Technical Program Manager",
+      "title": "Business Analyst",
       "company": "Initech Cloud",
       "location": "Columbus, OH",
-      "score": 9,
-      "url": "https://example.com/job/1003"
-    },
-    {
-      "title": "AI Product Manager",
-      "company": "Initech Cloud",
-      "location": "Austin, TX",
-      "score": 8,
-      "url": "https://example.com/job/1004"
-    },
-    {
-      "title": "Technical Program Manager",
-      "company": "Northwind Labs",
-      "location": "Indianapolis, IN",
-      "score": 7,
+      "score": 10,
       "url": "https://example.com/job/1000"
     },
     {
       "title": "AI Product Manager",
       "company": "Acme Analytics",
+      "location": "Remote (US)",
+      "score": 10,
+      "url": "https://example.com/job/1002"
+    },
+    {
+      "title": "Project Coordinator",
+      "company": "Hooli Works",
+      "location": "Remote (US)",
+      "score": 10,
+      "url": "https://example.com/job/1003"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Initech Cloud",
       "location": "Chicago, IL",
-      "score": 7,
+      "score": 8,
       "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "Data Operations Analyst",
+      "company": "Hooli Works",
+      "location": "Remote (US)",
+      "score": 7,
+      "url": "https://example.com/job/1004"
     }
   ]
 }
