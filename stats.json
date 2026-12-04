@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-03T23:04:27.713Z",
-  "generatedAtET": "12/3/2026 6:04:27 PM ET",
+  "generatedAt": "2026-12-04T12:18:31.855Z",
+  "generatedAtET": "12/4/2026 7:18:31 AM ET",
   "pipeline": {
-    "jobsScanned": 517,
-    "eligible": 182,
-    "score7plus": 79,
-    "approved": 8,
-    "applications": 35,
-    "interviews": 4,
-    "rejections": 11,
-    "recruiters": 1,
-    "crmTracked": 59
+    "jobsScanned": 655,
+    "eligible": 303,
+    "score7plus": 95,
+    "approved": 31,
+    "applications": 10,
+    "interviews": 1,
+    "rejections": 4,
+    "recruiters": 2,
+    "crmTracked": 14
   },
   "lastRuns": {
-    "jobScan": "2026-12-03T18:04:27.713Z",
-    "news": "2026-12-03T14:04:27.713Z",
-    "gmailParsed": "2026-12-03T21:04:27.713Z",
-    "newsGenerated": "2026-12-03T14:04:27.713Z"
+    "jobScan": "2026-12-04T07:18:31.855Z",
+    "news": "2026-12-04T03:18:31.855Z",
+    "gmailParsed": "2026-12-04T10:18:31.855Z",
+    "newsGenerated": "2026-12-04T03:18:31.855Z"
   },
   "aiCosts": {
-    "totalSpent": 0.4916,
-    "totalCalls": 386,
-    "lastUpdated": "2026-12-03T22:04:27.713Z"
+    "totalSpent": 0.8426,
+    "totalCalls": 458,
+    "lastUpdated": "2026-12-04T11:18:31.855Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Project Coordinator",
-      "company": "Hooli Works",
-      "location": "Indianapolis, IN",
-      "score": 9,
-      "url": "https://example.com/job/1001"
-    },
-    {
-      "title": "Technical Program Manager",
-      "company": "Example Corp",
-      "location": "Chicago, IL",
-      "score": 9,
-      "url": "https://example.com/job/1002"
+      "title": "Product Operations Associate",
+      "company": "Acme Analytics",
+      "location": "Remote (US)",
+      "score": 10,
+      "url": "https://example.com/job/1003"
     },
     {
       "title": "Project Coordinator",
       "company": "Initech Cloud",
-      "location": "Chicago, IL",
-      "score": 9,
+      "location": "Austin, TX",
+      "score": 10,
       "url": "https://example.com/job/1004"
     },
     {
       "title": "Product Operations Associate",
-      "company": "Initech Cloud",
-      "location": "Indianapolis, IN",
-      "score": 7,
+      "company": "Globex Systems",
+      "location": "Columbus, OH",
+      "score": 9,
       "url": "https://example.com/job/1000"
     },
     {
-      "title": "Technical Program Manager",
-      "company": "Initech Cloud",
-      "location": "Austin, TX",
-      "score": 7,
-      "url": "https://example.com/job/1003"
+      "title": "Business Analyst",
+      "company": "Example Corp",
+      "location": "Remote (US)",
+      "score": 8,
+      "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Example Corp",
+      "location": "Indianapolis, IN",
+      "score": 8,
+      "url": "https://example.com/job/1002"
     }
   ]
 }
