@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-04T12:18:31.855Z",
-  "generatedAtET": "12/4/2026 7:18:31 AM ET",
+  "generatedAt": "2026-12-05T05:29:18.299Z",
+  "generatedAtET": "12/5/2026 12:29:18 AM ET",
   "pipeline": {
-    "jobsScanned": 655,
-    "eligible": 303,
-    "score7plus": 95,
-    "approved": 31,
-    "applications": 10,
-    "interviews": 1,
-    "rejections": 4,
-    "recruiters": 2,
-    "crmTracked": 14
+    "jobsScanned": 688,
+    "eligible": 339,
+    "score7plus": 136,
+    "approved": 13,
+    "applications": 16,
+    "interviews": 2,
+    "rejections": 9,
+    "recruiters": 0,
+    "crmTracked": 46
   },
   "lastRuns": {
-    "jobScan": "2026-12-04T07:18:31.855Z",
-    "news": "2026-12-04T03:18:31.855Z",
-    "gmailParsed": "2026-12-04T10:18:31.855Z",
-    "newsGenerated": "2026-12-04T03:18:31.855Z"
+    "jobScan": "2026-12-05T00:29:18.299Z",
+    "news": "2026-12-04T20:29:18.299Z",
+    "gmailParsed": "2026-12-05T03:29:18.299Z",
+    "newsGenerated": "2026-12-04T20:29:18.299Z"
   },
   "aiCosts": {
-    "totalSpent": 0.8426,
-    "totalCalls": 458,
-    "lastUpdated": "2026-12-04T11:18:31.855Z"
+    "totalSpent": 0.7742,
+    "totalCalls": 432,
+    "lastUpdated": "2026-12-05T04:29:18.299Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Product Operations Associate",
-      "company": "Acme Analytics",
-      "location": "Remote (US)",
-      "score": 10,
-      "url": "https://example.com/job/1003"
+      "title": "Data Operations Analyst",
+      "company": "Example Corp",
+      "location": "Chicago, IL",
+      "score": 9,
+      "url": "https://example.com/job/1002"
     },
     {
-      "title": "Project Coordinator",
+      "title": "Data Operations Analyst",
       "company": "Initech Cloud",
       "location": "Austin, TX",
-      "score": 10,
-      "url": "https://example.com/job/1004"
-    },
-    {
-      "title": "Product Operations Associate",
-      "company": "Globex Systems",
-      "location": "Columbus, OH",
-      "score": 9,
-      "url": "https://example.com/job/1000"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Example Corp",
-      "location": "Remote (US)",
       "score": 8,
       "url": "https://example.com/job/1001"
     },
     {
-      "title": "AI Product Manager",
-      "company": "Example Corp",
-      "location": "Indianapolis, IN",
+      "title": "Business Analyst",
+      "company": "Initech Cloud",
+      "location": "Chicago, IL",
       "score": 8,
-      "url": "https://example.com/job/1002"
+      "url": "https://example.com/job/1003"
+    },
+    {
+      "title": "Product Operations Associate",
+      "company": "Acme Analytics",
+      "location": "Columbus, OH",
+      "score": 7,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Hooli Works",
+      "location": "Remote (US)",
+      "score": 7,
+      "url": "https://example.com/job/1004"
     }
   ]
 }
