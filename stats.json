@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-05T05:29:18.299Z",
-  "generatedAtET": "12/5/2026 12:29:18 AM ET",
+  "generatedAt": "2026-12-06T05:06:52.778Z",
+  "generatedAtET": "12/6/2026 12:06:52 AM ET",
   "pipeline": {
-    "jobsScanned": 688,
-    "eligible": 339,
-    "score7plus": 136,
-    "approved": 13,
-    "applications": 16,
-    "interviews": 2,
-    "rejections": 9,
+    "jobsScanned": 817,
+    "eligible": 434,
+    "score7plus": 166,
+    "approved": 17,
+    "applications": 10,
+    "interviews": 1,
+    "rejections": 4,
     "recruiters": 0,
-    "crmTracked": 46
+    "crmTracked": 69
   },
   "lastRuns": {
-    "jobScan": "2026-12-05T00:29:18.299Z",
-    "news": "2026-12-04T20:29:18.299Z",
-    "gmailParsed": "2026-12-05T03:29:18.299Z",
-    "newsGenerated": "2026-12-04T20:29:18.299Z"
+    "jobScan": "2026-12-06T00:06:52.778Z",
+    "news": "2026-12-05T20:06:52.778Z",
+    "gmailParsed": "2026-12-06T03:06:52.778Z",
+    "newsGenerated": "2026-12-05T20:06:52.778Z"
   },
   "aiCosts": {
-    "totalSpent": 0.7742,
-    "totalCalls": 432,
-    "lastUpdated": "2026-12-05T04:29:18.299Z"
+    "totalSpent": 0.2916,
+    "totalCalls": 765,
+    "lastUpdated": "2026-12-06T04:06:52.778Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -32,35 +32,35 @@
     {
       "title": "Data Operations Analyst",
       "company": "Example Corp",
-      "location": "Chicago, IL",
-      "score": 9,
-      "url": "https://example.com/job/1002"
-    },
-    {
-      "title": "Data Operations Analyst",
-      "company": "Initech Cloud",
-      "location": "Austin, TX",
-      "score": 8,
+      "location": "Indianapolis, IN",
+      "score": 10,
       "url": "https://example.com/job/1001"
     },
     {
-      "title": "Business Analyst",
-      "company": "Initech Cloud",
-      "location": "Chicago, IL",
+      "title": "Data Operations Analyst",
+      "company": "Northwind Labs",
+      "location": "Remote (US)",
+      "score": 10,
+      "url": "https://example.com/job/1002"
+    },
+    {
+      "title": "Product Operations Associate",
+      "company": "Globex Systems",
+      "location": "Indianapolis, IN",
+      "score": 8,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "Product Operations Associate",
+      "company": "Hooli Works",
+      "location": "Indianapolis, IN",
       "score": 8,
       "url": "https://example.com/job/1003"
     },
     {
-      "title": "Product Operations Associate",
-      "company": "Acme Analytics",
-      "location": "Columbus, OH",
-      "score": 7,
-      "url": "https://example.com/job/1000"
-    },
-    {
       "title": "AI Product Manager",
-      "company": "Hooli Works",
-      "location": "Remote (US)",
+      "company": "Example Corp",
+      "location": "Chicago, IL",
       "score": 7,
       "url": "https://example.com/job/1004"
     }
