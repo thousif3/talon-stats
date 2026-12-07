@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-06T05:06:52.778Z",
-  "generatedAtET": "12/6/2026 12:06:52 AM ET",
+  "generatedAt": "2026-12-07T05:32:16.078Z",
+  "generatedAtET": "12/7/2026 12:32:16 AM ET",
   "pipeline": {
-    "jobsScanned": 817,
-    "eligible": 434,
-    "score7plus": 166,
-    "approved": 17,
-    "applications": 10,
-    "interviews": 1,
-    "rejections": 4,
+    "jobsScanned": 792,
+    "eligible": 240,
+    "score7plus": 118,
+    "approved": 45,
+    "applications": 49,
+    "interviews": 10,
+    "rejections": 10,
     "recruiters": 0,
-    "crmTracked": 69
+    "crmTracked": 80
   },
   "lastRuns": {
-    "jobScan": "2026-12-06T00:06:52.778Z",
-    "news": "2026-12-05T20:06:52.778Z",
-    "gmailParsed": "2026-12-06T03:06:52.778Z",
-    "newsGenerated": "2026-12-05T20:06:52.778Z"
+    "jobScan": "2026-12-07T00:32:16.078Z",
+    "news": "2026-12-06T20:32:16.078Z",
+    "gmailParsed": "2026-12-07T03:32:16.078Z",
+    "newsGenerated": "2026-12-06T20:32:16.078Z"
   },
   "aiCosts": {
-    "totalSpent": 0.2916,
-    "totalCalls": 765,
-    "lastUpdated": "2026-12-06T04:06:52.778Z"
+    "totalSpent": 0.2549,
+    "totalCalls": 440,
+    "lastUpdated": "2026-12-07T04:32:16.078Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Data Operations Analyst",
+      "title": "Product Operations Associate",
       "company": "Example Corp",
       "location": "Indianapolis, IN",
-      "score": 10,
-      "url": "https://example.com/job/1001"
-    },
-    {
-      "title": "Data Operations Analyst",
-      "company": "Northwind Labs",
-      "location": "Remote (US)",
       "score": 10,
       "url": "https://example.com/job/1002"
     },
     {
-      "title": "Product Operations Associate",
+      "title": "Technical Program Manager",
       "company": "Globex Systems",
-      "location": "Indianapolis, IN",
-      "score": 8,
-      "url": "https://example.com/job/1000"
-    },
-    {
-      "title": "Product Operations Associate",
-      "company": "Hooli Works",
-      "location": "Indianapolis, IN",
-      "score": 8,
+      "location": "Chicago, IL",
+      "score": 10,
       "url": "https://example.com/job/1003"
     },
     {
-      "title": "AI Product Manager",
-      "company": "Example Corp",
+      "title": "Product Operations Associate",
+      "company": "Globex Systems",
       "location": "Chicago, IL",
-      "score": 7,
+      "score": 9,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Hooli Works",
+      "location": "Indianapolis, IN",
+      "score": 9,
       "url": "https://example.com/job/1004"
+    },
+    {
+      "title": "Technical Program Manager",
+      "company": "Globex Systems",
+      "location": "Austin, TX",
+      "score": 7,
+      "url": "https://example.com/job/1001"
     }
   ]
 }
