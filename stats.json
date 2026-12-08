@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-07T05:32:16.078Z",
-  "generatedAtET": "12/7/2026 12:32:16 AM ET",
+  "generatedAt": "2026-12-08T09:14:17.162Z",
+  "generatedAtET": "12/8/2026 4:14:17 AM ET",
   "pipeline": {
-    "jobsScanned": 792,
-    "eligible": 240,
-    "score7plus": 118,
-    "approved": 45,
-    "applications": 49,
-    "interviews": 10,
-    "rejections": 10,
+    "jobsScanned": 617,
+    "eligible": 329,
+    "score7plus": 94,
+    "approved": 35,
+    "applications": 60,
+    "interviews": 3,
+    "rejections": 14,
     "recruiters": 0,
-    "crmTracked": 80
+    "crmTracked": 48
   },
   "lastRuns": {
-    "jobScan": "2026-12-07T00:32:16.078Z",
-    "news": "2026-12-06T20:32:16.078Z",
-    "gmailParsed": "2026-12-07T03:32:16.078Z",
-    "newsGenerated": "2026-12-06T20:32:16.078Z"
+    "jobScan": "2026-12-08T04:14:17.162Z",
+    "news": "2026-12-08T00:14:17.162Z",
+    "gmailParsed": "2026-12-08T07:14:17.162Z",
+    "newsGenerated": "2026-12-08T00:14:17.162Z"
   },
   "aiCosts": {
-    "totalSpent": 0.2549,
-    "totalCalls": 440,
-    "lastUpdated": "2026-12-07T04:32:16.078Z"
+    "totalSpent": 0.279,
+    "totalCalls": 619,
+    "lastUpdated": "2026-12-08T08:14:17.162Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Product Operations Associate",
-      "company": "Example Corp",
+      "title": "AI Product Manager",
+      "company": "Globex Systems",
       "location": "Indianapolis, IN",
       "score": 10,
+      "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Globex Systems",
+      "location": "Indianapolis, IN",
+      "score": 9,
       "url": "https://example.com/job/1002"
     },
     {
-      "title": "Technical Program Manager",
-      "company": "Globex Systems",
-      "location": "Chicago, IL",
-      "score": 10,
-      "url": "https://example.com/job/1003"
-    },
-    {
-      "title": "Product Operations Associate",
-      "company": "Globex Systems",
-      "location": "Chicago, IL",
-      "score": 9,
+      "title": "Business Analyst",
+      "company": "Example Corp",
+      "location": "Austin, TX",
+      "score": 8,
       "url": "https://example.com/job/1000"
     },
     {
-      "title": "AI Product Manager",
-      "company": "Hooli Works",
+      "title": "Business Analyst",
+      "company": "Northwind Labs",
       "location": "Indianapolis, IN",
-      "score": 9,
+      "score": 8,
       "url": "https://example.com/job/1004"
     },
     {
-      "title": "Technical Program Manager",
-      "company": "Globex Systems",
-      "location": "Austin, TX",
+      "title": "Project Coordinator",
+      "company": "Umbrella Data",
+      "location": "Chicago, IL",
       "score": 7,
-      "url": "https://example.com/job/1001"
+      "url": "https://example.com/job/1003"
     }
   ]
 }
