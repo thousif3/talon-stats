@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-10T12:21:53.655Z",
-  "generatedAtET": "12/10/2026 7:21:53 AM ET",
+  "generatedAt": "2026-12-11T13:01:55.323Z",
+  "generatedAtET": "12/11/2026 8:01:55 AM ET",
   "pipeline": {
-    "jobsScanned": 487,
-    "eligible": 200,
-    "score7plus": 93,
-    "approved": 25,
-    "applications": 42,
-    "interviews": 5,
-    "rejections": 23,
-    "recruiters": 5,
-    "crmTracked": 51
+    "jobsScanned": 616,
+    "eligible": 329,
+    "score7plus": 112,
+    "approved": 13,
+    "applications": 39,
+    "interviews": 4,
+    "rejections": 11,
+    "recruiters": 3,
+    "crmTracked": 65
   },
   "lastRuns": {
-    "jobScan": "2026-12-10T07:21:53.655Z",
-    "news": "2026-12-10T03:21:53.655Z",
-    "gmailParsed": "2026-12-10T10:21:53.655Z",
-    "newsGenerated": "2026-12-10T03:21:53.655Z"
+    "jobScan": "2026-12-11T08:01:55.323Z",
+    "news": "2026-12-11T04:01:55.323Z",
+    "gmailParsed": "2026-12-11T11:01:55.323Z",
+    "newsGenerated": "2026-12-11T04:01:55.323Z"
   },
   "aiCosts": {
-    "totalSpent": 0.4495,
-    "totalCalls": 788,
-    "lastUpdated": "2026-12-10T11:21:53.655Z"
+    "totalSpent": 0.2723,
+    "totalCalls": 289,
+    "lastUpdated": "2026-12-11T12:01:55.323Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,37 +30,37 @@
   },
   "topJobs": [
     {
-      "title": "Data Operations Analyst",
-      "company": "Initech Cloud",
-      "location": "Austin, TX",
-      "score": 10,
-      "url": "https://example.com/job/1001"
-    },
-    {
-      "title": "AI Product Manager",
-      "company": "Northwind Labs",
-      "location": "Austin, TX",
-      "score": 10,
-      "url": "https://example.com/job/1004"
-    },
-    {
-      "title": "Project Coordinator",
+      "title": "Technical Program Manager",
       "company": "Globex Systems",
-      "location": "Remote (US)",
-      "score": 8,
-      "url": "https://example.com/job/1000"
-    },
-    {
-      "title": "AI Product Manager",
-      "company": "Initech Cloud",
-      "location": "Indianapolis, IN",
-      "score": 7,
+      "location": "Columbus, OH",
+      "score": 9,
       "url": "https://example.com/job/1002"
     },
     {
-      "title": "AI Product Manager",
+      "title": "Product Operations Associate",
+      "company": "Acme Analytics",
+      "location": "Remote (US)",
+      "score": 8,
+      "url": "https://example.com/job/1004"
+    },
+    {
+      "title": "Data Operations Analyst",
+      "company": "Example Corp",
+      "location": "Remote (US)",
+      "score": 7,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "Technical Program Manager",
       "company": "Umbrella Data",
-      "location": "Chicago, IL",
+      "location": "Columbus, OH",
+      "score": 7,
+      "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "Product Operations Associate",
+      "company": "Umbrella Data",
+      "location": "Remote (US)",
       "score": 7,
       "url": "https://example.com/job/1003"
     }
