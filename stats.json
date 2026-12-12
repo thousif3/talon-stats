@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-11T13:01:55.323Z",
-  "generatedAtET": "12/11/2026 8:01:55 AM ET",
+  "generatedAt": "2026-12-12T13:10:52.307Z",
+  "generatedAtET": "12/12/2026 8:10:52 AM ET",
   "pipeline": {
-    "jobsScanned": 616,
-    "eligible": 329,
-    "score7plus": 112,
-    "approved": 13,
-    "applications": 39,
-    "interviews": 4,
+    "jobsScanned": 800,
+    "eligible": 249,
+    "score7plus": 70,
+    "approved": 19,
+    "applications": 23,
+    "interviews": 1,
     "rejections": 11,
-    "recruiters": 3,
-    "crmTracked": 65
+    "recruiters": 0,
+    "crmTracked": 55
   },
   "lastRuns": {
-    "jobScan": "2026-12-11T08:01:55.323Z",
-    "news": "2026-12-11T04:01:55.323Z",
-    "gmailParsed": "2026-12-11T11:01:55.323Z",
-    "newsGenerated": "2026-12-11T04:01:55.323Z"
+    "jobScan": "2026-12-12T08:10:52.307Z",
+    "news": "2026-12-12T04:10:52.307Z",
+    "gmailParsed": "2026-12-12T11:10:52.307Z",
+    "newsGenerated": "2026-12-12T04:10:52.307Z"
   },
   "aiCosts": {
-    "totalSpent": 0.2723,
-    "totalCalls": 289,
-    "lastUpdated": "2026-12-11T12:01:55.323Z"
+    "totalSpent": 0.2242,
+    "totalCalls": 829,
+    "lastUpdated": "2026-12-12T12:10:52.307Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -31,38 +31,38 @@
   "topJobs": [
     {
       "title": "Technical Program Manager",
-      "company": "Globex Systems",
-      "location": "Columbus, OH",
-      "score": 9,
-      "url": "https://example.com/job/1002"
+      "company": "Example Corp",
+      "location": "Chicago, IL",
+      "score": 10,
+      "url": "https://example.com/job/1001"
     },
     {
-      "title": "Product Operations Associate",
-      "company": "Acme Analytics",
+      "title": "Business Analyst",
+      "company": "Initech Cloud",
       "location": "Remote (US)",
-      "score": 8,
-      "url": "https://example.com/job/1004"
+      "score": 10,
+      "url": "https://example.com/job/1003"
     },
     {
       "title": "Data Operations Analyst",
       "company": "Example Corp",
-      "location": "Remote (US)",
-      "score": 7,
+      "location": "Indianapolis, IN",
+      "score": 9,
       "url": "https://example.com/job/1000"
     },
     {
-      "title": "Technical Program Manager",
-      "company": "Umbrella Data",
-      "location": "Columbus, OH",
+      "title": "Business Analyst",
+      "company": "Hooli Works",
+      "location": "Indianapolis, IN",
       "score": 7,
-      "url": "https://example.com/job/1001"
+      "url": "https://example.com/job/1002"
     },
     {
       "title": "Product Operations Associate",
-      "company": "Umbrella Data",
-      "location": "Remote (US)",
+      "company": "Northwind Labs",
+      "location": "Chicago, IL",
       "score": 7,
-      "url": "https://example.com/job/1003"
+      "url": "https://example.com/job/1004"
     }
   ]
 }
