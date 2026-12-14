@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-13T11:01:47.411Z",
-  "generatedAtET": "12/13/2026 6:01:47 AM ET",
+  "generatedAt": "2026-12-14T11:49:32.567Z",
+  "generatedAtET": "12/14/2026 6:49:32 AM ET",
   "pipeline": {
-    "jobsScanned": 449,
-    "eligible": 127,
-    "score7plus": 29,
-    "approved": 10,
-    "applications": 29,
-    "interviews": 3,
-    "rejections": 15,
-    "recruiters": 3,
-    "crmTracked": 40
+    "jobsScanned": 782,
+    "eligible": 249,
+    "score7plus": 73,
+    "approved": 7,
+    "applications": 44,
+    "interviews": 5,
+    "rejections": 14,
+    "recruiters": 0,
+    "crmTracked": 21
   },
   "lastRuns": {
-    "jobScan": "2026-12-13T06:01:47.411Z",
-    "news": "2026-12-13T02:01:47.411Z",
-    "gmailParsed": "2026-12-13T09:01:47.411Z",
-    "newsGenerated": "2026-12-13T02:01:47.411Z"
+    "jobScan": "2026-12-14T06:49:32.567Z",
+    "news": "2026-12-14T02:49:32.567Z",
+    "gmailParsed": "2026-12-14T09:49:32.567Z",
+    "newsGenerated": "2026-12-14T02:49:32.567Z"
   },
   "aiCosts": {
-    "totalSpent": 0.7056,
-    "totalCalls": 856,
-    "lastUpdated": "2026-12-13T10:01:47.411Z"
+    "totalSpent": 0.2797,
+    "totalCalls": 876,
+    "lastUpdated": "2026-12-14T10:49:32.567Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,37 +30,37 @@
   },
   "topJobs": [
     {
-      "title": "Project Coordinator",
-      "company": "Northwind Labs",
-      "location": "Columbus, OH",
+      "title": "AI Product Manager",
+      "company": "Globex Systems",
+      "location": "Chicago, IL",
       "score": 10,
-      "url": "https://example.com/job/1000"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Example Corp",
-      "location": "Austin, TX",
-      "score": 9,
-      "url": "https://example.com/job/1004"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Northwind Labs",
-      "location": "Austin, TX",
-      "score": 8,
-      "url": "https://example.com/job/1002"
+      "url": "https://example.com/job/1003"
     },
     {
       "title": "Business Analyst",
       "company": "Hooli Works",
-      "location": "Chicago, IL",
-      "score": 8,
-      "url": "https://example.com/job/1003"
+      "location": "Remote (US)",
+      "score": 9,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Northwind Labs",
+      "location": "Remote (US)",
+      "score": 9,
+      "url": "https://example.com/job/1002"
     },
     {
       "title": "Project Coordinator",
       "company": "Acme Analytics",
-      "location": "Chicago, IL",
+      "location": "Columbus, OH",
+      "score": 8,
+      "url": "https://example.com/job/1004"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Globex Systems",
+      "location": "Indianapolis, IN",
       "score": 7,
       "url": "https://example.com/job/1001"
     }
