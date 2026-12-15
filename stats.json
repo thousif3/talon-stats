@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-14T11:49:32.567Z",
-  "generatedAtET": "12/14/2026 6:49:32 AM ET",
+  "generatedAt": "2026-12-15T17:50:33.214Z",
+  "generatedAtET": "12/15/2026 12:50:33 PM ET",
   "pipeline": {
-    "jobsScanned": 782,
-    "eligible": 249,
-    "score7plus": 73,
-    "approved": 7,
-    "applications": 44,
-    "interviews": 5,
-    "rejections": 14,
-    "recruiters": 0,
-    "crmTracked": 21
+    "jobsScanned": 389,
+    "eligible": 105,
+    "score7plus": 24,
+    "approved": 9,
+    "applications": 8,
+    "interviews": 1,
+    "rejections": 3,
+    "recruiters": 1,
+    "crmTracked": 11
   },
   "lastRuns": {
-    "jobScan": "2026-12-14T06:49:32.567Z",
-    "news": "2026-12-14T02:49:32.567Z",
-    "gmailParsed": "2026-12-14T09:49:32.567Z",
-    "newsGenerated": "2026-12-14T02:49:32.567Z"
+    "jobScan": "2026-12-15T12:50:33.214Z",
+    "news": "2026-12-15T08:50:33.214Z",
+    "gmailParsed": "2026-12-15T15:50:33.214Z",
+    "newsGenerated": "2026-12-15T08:50:33.214Z"
   },
   "aiCosts": {
-    "totalSpent": 0.2797,
-    "totalCalls": 876,
-    "lastUpdated": "2026-12-14T10:49:32.567Z"
+    "totalSpent": 0.8369,
+    "totalCalls": 249,
+    "lastUpdated": "2026-12-15T16:50:33.214Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "AI Product Manager",
-      "company": "Globex Systems",
+      "title": "Project Coordinator",
+      "company": "Acme Analytics",
+      "location": "Columbus, OH",
+      "score": 10,
+      "url": "https://example.com/job/1000"
+    },
+    {
+      "title": "Technical Program Manager",
+      "company": "Hooli Works",
       "location": "Chicago, IL",
       "score": 10,
+      "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "Data Operations Analyst",
+      "company": "Initech Cloud",
+      "location": "Remote (US)",
+      "score": 7,
+      "url": "https://example.com/job/1002"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Acme Analytics",
+      "location": "Chicago, IL",
+      "score": 7,
       "url": "https://example.com/job/1003"
     },
     {
       "title": "Business Analyst",
-      "company": "Hooli Works",
-      "location": "Remote (US)",
-      "score": 9,
-      "url": "https://example.com/job/1000"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Northwind Labs",
-      "location": "Remote (US)",
-      "score": 9,
-      "url": "https://example.com/job/1002"
-    },
-    {
-      "title": "Project Coordinator",
-      "company": "Acme Analytics",
-      "location": "Columbus, OH",
-      "score": 8,
-      "url": "https://example.com/job/1004"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Globex Systems",
-      "location": "Indianapolis, IN",
+      "company": "Initech Cloud",
+      "location": "Austin, TX",
       "score": 7,
-      "url": "https://example.com/job/1001"
+      "url": "https://example.com/job/1004"
     }
   ]
 }
