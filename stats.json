@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-17T04:05:23.244Z",
-  "generatedAtET": "12/16/2026 11:05:23 PM ET",
+  "generatedAt": "2026-12-18T03:28:04.782Z",
+  "generatedAtET": "12/17/2026 10:28:04 PM ET",
   "pipeline": {
-    "jobsScanned": 767,
-    "eligible": 420,
-    "score7plus": 95,
-    "approved": 16,
-    "applications": 8,
+    "jobsScanned": 432,
+    "eligible": 224,
+    "score7plus": 106,
+    "approved": 13,
+    "applications": 10,
     "interviews": 1,
-    "rejections": 2,
-    "recruiters": 0,
-    "crmTracked": 40
+    "rejections": 3,
+    "recruiters": 2,
+    "crmTracked": 43
   },
   "lastRuns": {
-    "jobScan": "2026-12-16T23:05:23.244Z",
-    "news": "2026-12-16T19:05:23.244Z",
-    "gmailParsed": "2026-12-17T02:05:23.244Z",
-    "newsGenerated": "2026-12-16T19:05:23.244Z"
+    "jobScan": "2026-12-17T22:28:04.782Z",
+    "news": "2026-12-17T18:28:04.782Z",
+    "gmailParsed": "2026-12-18T01:28:04.782Z",
+    "newsGenerated": "2026-12-17T18:28:04.782Z"
   },
   "aiCosts": {
-    "totalSpent": 0.3217,
-    "totalCalls": 696,
-    "lastUpdated": "2026-12-17T03:05:23.244Z"
+    "totalSpent": 0.3394,
+    "totalCalls": 854,
+    "lastUpdated": "2026-12-18T02:28:04.782Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Business Analyst",
-      "company": "Example Corp",
-      "location": "Remote (US)",
+      "title": "AI Product Manager",
+      "company": "Hooli Works",
+      "location": "Chicago, IL",
       "score": 10,
       "url": "https://example.com/job/1001"
     },
     {
-      "title": "Product Operations Associate",
-      "company": "Acme Analytics",
-      "location": "Columbus, OH",
-      "score": 10,
-      "url": "https://example.com/job/1002"
-    },
-    {
-      "title": "Product Operations Associate",
-      "company": "Umbrella Data",
-      "location": "Indianapolis, IN",
+      "title": "Technical Program Manager",
+      "company": "Northwind Labs",
+      "location": "Austin, TX",
       "score": 9,
       "url": "https://example.com/job/1000"
     },
     {
-      "title": "AI Product Manager",
-      "company": "Acme Analytics",
+      "title": "Project Coordinator",
+      "company": "Globex Systems",
       "location": "Remote (US)",
+      "score": 9,
+      "url": "https://example.com/job/1003"
+    },
+    {
+      "title": "Product Operations Associate",
+      "company": "Hooli Works",
+      "location": "Austin, TX",
       "score": 9,
       "url": "https://example.com/job/1004"
     },
     {
-      "title": "AI Product Manager",
-      "company": "Example Corp",
-      "location": "Austin, TX",
+      "title": "Business Analyst",
+      "company": "Globex Systems",
+      "location": "Chicago, IL",
       "score": 8,
-      "url": "https://example.com/job/1003"
+      "url": "https://example.com/job/1002"
     }
   ]
 }
