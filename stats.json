@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-20T03:02:02.650Z",
-  "generatedAtET": "12/19/2026 10:02:02 PM ET",
+  "generatedAt": "2026-12-21T03:24:59.724Z",
+  "generatedAtET": "12/20/2026 10:24:59 PM ET",
   "pipeline": {
-    "jobsScanned": 324,
-    "eligible": 144,
-    "score7plus": 57,
-    "approved": 20,
-    "applications": 15,
+    "jobsScanned": 376,
+    "eligible": 185,
+    "score7plus": 55,
+    "approved": 14,
+    "applications": 16,
     "interviews": 1,
-    "rejections": 6,
-    "recruiters": 2,
-    "crmTracked": 48
+    "rejections": 4,
+    "recruiters": 1,
+    "crmTracked": 25
   },
   "lastRuns": {
-    "jobScan": "2026-12-19T22:02:02.650Z",
-    "news": "2026-12-19T18:02:02.650Z",
-    "gmailParsed": "2026-12-20T01:02:02.650Z",
-    "newsGenerated": "2026-12-19T18:02:02.650Z"
+    "jobScan": "2026-12-20T22:24:59.724Z",
+    "news": "2026-12-20T18:24:59.724Z",
+    "gmailParsed": "2026-12-21T01:24:59.724Z",
+    "newsGenerated": "2026-12-20T18:24:59.724Z"
   },
   "aiCosts": {
-    "totalSpent": 0.0701,
-    "totalCalls": 772,
-    "lastUpdated": "2026-12-20T02:02:02.650Z"
+    "totalSpent": 0.7215,
+    "totalCalls": 498,
+    "lastUpdated": "2026-12-21T02:24:59.724Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -32,37 +32,37 @@
     {
       "title": "AI Product Manager",
       "company": "Example Corp",
-      "location": "Indianapolis, IN",
-      "score": 10,
+      "location": "Chicago, IL",
+      "score": 9,
       "url": "https://example.com/job/1002"
     },
     {
-      "title": "Business Analyst",
-      "company": "Umbrella Data",
-      "location": "Indianapolis, IN",
-      "score": 10,
-      "url": "https://example.com/job/1004"
-    },
-    {
       "title": "Technical Program Manager",
-      "company": "Initech Cloud",
-      "location": "Austin, TX",
+      "company": "Globex Systems",
+      "location": "Remote (US)",
       "score": 9,
-      "url": "https://example.com/job/1001"
+      "url": "https://example.com/job/1003"
     },
     {
-      "title": "Business Analyst",
+      "title": "Project Coordinator",
       "company": "Example Corp",
-      "location": "Remote (US)",
+      "location": "Austin, TX",
       "score": 8,
       "url": "https://example.com/job/1000"
     },
     {
-      "title": "Business Analyst",
-      "company": "Initech Cloud",
-      "location": "Remote (US)",
+      "title": "Technical Program Manager",
+      "company": "Umbrella Data",
+      "location": "Columbus, OH",
       "score": 7,
-      "url": "https://example.com/job/1003"
+      "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "Technical Program Manager",
+      "company": "Example Corp",
+      "location": "Chicago, IL",
+      "score": 7,
+      "url": "https://example.com/job/1004"
     }
   ]
 }
