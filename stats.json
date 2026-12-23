@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-22T05:00:26.441Z",
-  "generatedAtET": "12/22/2026 12:00:26 AM ET",
+  "generatedAt": "2026-12-23T04:15:58.165Z",
+  "generatedAtET": "12/22/2026 11:15:58 PM ET",
   "pipeline": {
-    "jobsScanned": 694,
-    "eligible": 193,
-    "score7plus": 92,
-    "approved": 5,
-    "applications": 58,
-    "interviews": 10,
-    "rejections": 26,
+    "jobsScanned": 414,
+    "eligible": 163,
+    "score7plus": 33,
+    "approved": 10,
+    "applications": 33,
+    "interviews": 6,
+    "rejections": 13,
     "recruiters": 2,
-    "crmTracked": 42
+    "crmTracked": 14
   },
   "lastRuns": {
-    "jobScan": "2026-12-22T00:00:26.441Z",
-    "news": "2026-12-21T20:00:26.441Z",
-    "gmailParsed": "2026-12-22T03:00:26.441Z",
-    "newsGenerated": "2026-12-21T20:00:26.441Z"
+    "jobScan": "2026-12-22T23:15:58.165Z",
+    "news": "2026-12-22T19:15:58.165Z",
+    "gmailParsed": "2026-12-23T02:15:58.165Z",
+    "newsGenerated": "2026-12-22T19:15:58.165Z"
   },
   "aiCosts": {
-    "totalSpent": 0.7625,
-    "totalCalls": 724,
-    "lastUpdated": "2026-12-22T04:00:26.441Z"
+    "totalSpent": 0.4446,
+    "totalCalls": 850,
+    "lastUpdated": "2026-12-23T03:15:58.165Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,39 +30,39 @@
   },
   "topJobs": [
     {
-      "title": "Business Analyst",
-      "company": "Umbrella Data",
-      "location": "Remote (US)",
+      "title": "Product Operations Associate",
+      "company": "Example Corp",
+      "location": "Columbus, OH",
       "score": 10,
+      "url": "https://example.com/job/1003"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Hooli Works",
+      "location": "Austin, TX",
+      "score": 9,
       "url": "https://example.com/job/1000"
     },
     {
       "title": "Technical Program Manager",
-      "company": "Northwind Labs",
-      "location": "Austin, TX",
-      "score": 9,
+      "company": "Acme Analytics",
+      "location": "Chicago, IL",
+      "score": 8,
       "url": "https://example.com/job/1001"
     },
     {
       "title": "Business Analyst",
-      "company": "Initech Cloud",
-      "location": "Indianapolis, IN",
-      "score": 9,
-      "url": "https://example.com/job/1002"
-    },
-    {
-      "title": "Product Operations Associate",
-      "company": "Acme Analytics",
-      "location": "Chicago, IL",
-      "score": 8,
-      "url": "https://example.com/job/1003"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Umbrella Data",
+      "company": "Northwind Labs",
       "location": "Remote (US)",
-      "score": 7,
+      "score": 8,
       "url": "https://example.com/job/1004"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "Northwind Labs",
+      "location": "Indianapolis, IN",
+      "score": 7,
+      "url": "https://example.com/job/1002"
     }
   ]
 }
