@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-24T04:23:13.707Z",
-  "generatedAtET": "12/23/2026 11:23:13 PM ET",
+  "generatedAt": "2026-12-25T04:01:52.242Z",
+  "generatedAtET": "12/24/2026 11:01:52 PM ET",
   "pipeline": {
-    "jobsScanned": 343,
-    "eligible": 185,
-    "score7plus": 82,
-    "approved": 6,
-    "applications": 36,
-    "interviews": 5,
-    "rejections": 8,
-    "recruiters": 7,
-    "crmTracked": 77
+    "jobsScanned": 892,
+    "eligible": 250,
+    "score7plus": 54,
+    "approved": 15,
+    "applications": 52,
+    "interviews": 10,
+    "rejections": 30,
+    "recruiters": 4,
+    "crmTracked": 22
   },
   "lastRuns": {
-    "jobScan": "2026-12-23T23:23:13.707Z",
-    "news": "2026-12-23T19:23:13.707Z",
-    "gmailParsed": "2026-12-24T02:23:13.707Z",
-    "newsGenerated": "2026-12-23T19:23:13.707Z"
+    "jobScan": "2026-12-24T23:01:52.242Z",
+    "news": "2026-12-24T19:01:52.242Z",
+    "gmailParsed": "2026-12-25T02:01:52.242Z",
+    "newsGenerated": "2026-12-24T19:01:52.242Z"
   },
   "aiCosts": {
-    "totalSpent": 0.5927,
-    "totalCalls": 818,
-    "lastUpdated": "2026-12-24T03:23:13.707Z"
+    "totalSpent": 0.8205,
+    "totalCalls": 877,
+    "lastUpdated": "2026-12-25T03:01:52.242Z"
   },
   "recentNews": {
     "visa": "Mock item: placeholder visa and immigration update (demo data, not real).",
@@ -30,37 +30,37 @@
   },
   "topJobs": [
     {
-      "title": "Data Operations Analyst",
-      "company": "Acme Analytics",
-      "location": "Columbus, OH",
-      "score": 9,
-      "url": "https://example.com/job/1001"
-    },
-    {
-      "title": "AI Product Manager",
-      "company": "Acme Analytics",
-      "location": "Columbus, OH",
-      "score": 9,
+      "title": "Technical Program Manager",
+      "company": "Northwind Labs",
+      "location": "Remote (US)",
+      "score": 10,
       "url": "https://example.com/job/1004"
     },
     {
-      "title": "Technical Program Manager",
-      "company": "Initech Cloud",
-      "location": "Columbus, OH",
-      "score": 8,
+      "title": "Data Operations Analyst",
+      "company": "Hooli Works",
+      "location": "Remote (US)",
+      "score": 9,
       "url": "https://example.com/job/1000"
     },
     {
-      "title": "AI Product Manager",
-      "company": "Northwind Labs",
-      "location": "Chicago, IL",
-      "score": 7,
+      "title": "Business Analyst",
+      "company": "Umbrella Data",
+      "location": "Columbus, OH",
+      "score": 9,
       "url": "https://example.com/job/1002"
     },
     {
       "title": "AI Product Manager",
-      "company": "Initech Cloud",
-      "location": "Remote (US)",
+      "company": "Globex Systems",
+      "location": "Austin, TX",
+      "score": 8,
+      "url": "https://example.com/job/1001"
+    },
+    {
+      "title": "Project Coordinator",
+      "company": "Northwind Labs",
+      "location": "Indianapolis, IN",
       "score": 7,
       "url": "https://example.com/job/1003"
     }
